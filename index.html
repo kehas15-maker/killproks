@@ -1430,44 +1430,80 @@
           </div>
         </div>
 
-        <div class="accordion wip">
+               <!-- НОВАЯ ВКЛАДКА: ТАБЛИЦА ЭФФЕКТИВНОСТИ СЕТОВ -->
+        <div class="accordion">
           <button class="accordion-header" onclick="toggleAccordion(this)">
-            <span>Алгоритм скупки вещей за пилюли <span class="badge">В разработке</span></span>
+            <span>Таблица эффективности сетов (Цена-Качество)</span>
             <span>▼</span>
           </button>
           <div class="accordion-body">
-            <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
-              <div style="background: var(--bg-input); padding: 14px; border-radius: 8px; border: 1px solid var(--border);">
-                <h4 style="margin-bottom: 6px;">Скупка за пилюли (С донатом)</h4>
-                <p style="color: var(--text-muted); font-size: 0.9rem;">Алгоритм пока в разработке...</p>
-              </div>
-              <div style="background: var(--bg-input); padding: 14px; border-radius: 8px; border: 1px solid var(--border);">
-                <h4 style="margin-bottom: 6px;">Скупка за пилюли (Без доната)</h4>
-                <p style="color: var(--text-muted); font-size: 0.9rem;">Алгоритм пока в разработке...</p>
-              </div>
+            <div class="card" style="margin-top: 10px; padding: 15px;">
+                <div style="overflow-x: auto; -webkit-overflow-scrolling: touch;">
+                    <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; white-space: nowrap;">
+                        <thead>
+                            <tr style="background: rgba(255,255,255,0.05); text-align: left;">
+                                <th style="padding: 10px; border-bottom: 2px solid var(--border);">№</th>
+                                <th style="padding: 10px; border-bottom: 2px solid var(--border);">Название сета</th>
+                                <th style="padding: 10px; border-bottom: 2px solid var(--border);">Уровень</th>
+                                <th style="padding: 10px; border-bottom: 2px solid var(--border);">Цена (пилюли)</th>
+                                <th style="padding: 10px; border-bottom: 2px solid var(--border);">Б+А всего (с W-10)</th>
+                                <th style="padding: 10px; border-bottom: 2px solid var(--border); color: var(--cash);">Цена за 1 стат</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td style="padding: 8px 10px;">1</td><td style="padding: 8px 10px; color: var(--gold); font-weight: bold;">Арлекин 👑</td><td>10</td><td>8 855</td><td>245</td><td style="color: var(--cash); font-weight: bold;">36.14 🔥</td></tr>
+                            <tr><td style="padding: 8px 10px;">2</td><td style="padding: 8px 10px; color: var(--gold); font-weight: bold;">Оборотень</td><td>10</td><td>8 855</td><td>245</td><td style="color: var(--cash); font-weight: bold;">36.14 🔥</td></tr>
+                            <tr><td style="padding: 8px 10px;">3</td><td style="padding: 8px 10px; color: var(--gold); font-weight: bold;">Офицер</td><td>10</td><td>8 855</td><td>245</td><td style="color: var(--cash); font-weight: bold;">36.14 🔥</td></tr>
+                            <tr><td style="padding: 8px 10px;">4</td><td style="padding: 8px 10px; color: var(--gold); font-weight: bold;">Санта Клаус</td><td>10</td><td>8 855</td><td>245</td><td style="color: var(--cash); font-weight: bold;">36.14 🔥</td></tr>
+                            <tr><td style="padding: 8px 10px;">5</td><td style="padding: 8px 10px;">Leo</td><td>150</td><td>105 000</td><td>2 128</td><td>49.34</td></tr>
+                            <tr><td style="padding: 8px 10px;">6</td><td style="padding: 8px 10px;">Капитан Америка</td><td>113</td><td>13 265</td><td>259</td><td>51.22</td></tr>
+                            <tr><td style="padding: 8px 10px;">7</td><td style="padding: 8px 10px;">Чакки / Невеста Чакки</td><td>150</td><td>79 478</td><td>1 428</td><td>55.66</td></tr>
+                            <tr><td style="padding: 8px 10px;">8</td><td style="padding: 8px 10px;">Жених / Невеста</td><td>1</td><td>17 500</td><td>294</td><td>59.52</td></tr>
+                            <tr><td style="padding: 8px 10px;">9</td><td style="padding: 8px 10px;">Ангел / Ангелочек</td><td>1</td><td>17 500</td><td>294</td><td>59.52</td></tr>
+                            <tr><td style="padding: 8px 10px;">10</td><td style="padding: 8px 10px;">Бизнесмен / Бизнеследи</td><td>25</td><td>20 513</td><td>308</td><td>66.60</td></tr>
+                            <tr><td style="padding: 8px 10px;">11</td><td style="padding: 8px 10px;">Donnie</td><td>150</td><td>100 709</td><td>1 498</td><td>67.23</td></tr>
+                            <tr><td style="padding: 8px 10px;">12</td><td style="padding: 8px 10px;">Двемер</td><td>53</td><td>21 455</td><td>315</td><td>68.11</td></tr>
+                            <tr><td style="padding: 8px 10px;">13</td><td style="padding: 8px 10px;">Даэдра</td><td>28</td><td>21 455</td><td>301</td><td>71.28</td></tr>
+                            <tr><td style="padding: 8px 10px;">14</td><td style="padding: 8px 10px;">Bane</td><td>100</td><td>68 355</td><td>798</td><td>85.66</td></tr>
+                            <tr><td style="padding: 8px 10px;">15</td><td style="padding: 8px 10px;">KISS</td><td>100</td><td>66 815</td><td>728</td><td>91.78</td></tr>
+                            <tr><td style="padding: 8px 10px;">16</td><td style="padding: 8px 10px;">Крыса 🐾</td><td>60</td><td>4 500</td><td>48</td><td>93.75</td></tr>
+                            <tr><td style="padding: 8px 10px;">17</td><td style="padding: 8px 10px;">Кот 🐾</td><td>60</td><td>5 135</td><td>52</td><td>98.75</td></tr>
+                            <tr><td style="padding: 8px 10px;">18</td><td style="padding: 8px 10px;">Филин 🐾</td><td>60</td><td>5 750</td><td>56</td><td>102.68</td></tr>
+                            <tr><td style="padding: 8px 10px;">19</td><td style="padding: 8px 10px;">Кабал</td><td>65</td><td>31 500</td><td>294</td><td>107.14</td></tr>
+                            <tr><td style="padding: 8px 10px;">20</td><td style="padding: 8px 10px;">Мутант</td><td>70</td><td>36 400</td><td>322</td><td>113.04</td></tr>
+                            <tr><td style="padding: 8px 10px;">21</td><td style="padding: 8px 10px;">Кроха Горо 🐾</td><td>50</td><td>7 000</td><td>60</td><td>116.67</td></tr>
+                            <tr><td style="padding: 8px 10px;">22</td><td style="padding: 8px 10px;">Хим-защита</td><td>74</td><td>39 445</td><td>322</td><td>122.50</td></tr>
+                            <tr><td style="padding: 8px 10px;">23</td><td style="padding: 8px 10px;">Изверг</td><td>130</td><td>63 945</td><td>518</td><td>123.45</td></tr>
+                            <tr><td style="padding: 8px 10px;">24</td><td style="padding: 8px 10px;">Индеец / Индианка</td><td>117</td><td>96 915</td><td>728</td><td>133.13</td></tr>
+                            <tr><td style="padding: 8px 10px;">25</td><td style="padding: 8px 10px;">Самурай</td><td>120</td><td>93 191</td><td>700</td><td>133.13</td></tr>
+                            <tr><td style="padding: 8px 10px;">26</td><td style="padding: 8px 10px;">Пугало</td><td>78</td><td>43 295</td><td>322</td><td>134.46</td></tr>
+                            <tr><td style="padding: 8px 10px;">27</td><td style="padding: 8px 10px;">Павлин</td><td>80</td><td>47 250</td><td>329</td><td>143.62</td></tr>
+                            <tr><td style="padding: 8px 10px;">28</td><td style="padding: 8px 10px;">Жнец</td><td>130</td><td>64 715</td><td>448</td><td>144.45</td></tr>
+                            <tr><td style="padding: 8px 10px;">29</td><td style="padding: 8px 10px;">Сибиряк</td><td>85</td><td>50 050</td><td>329</td><td>152.13</td></tr>
+                            <tr><td style="padding: 8px 10px;">30</td><td style="padding: 8px 10px;">Отбросы</td><td>94</td><td>58 415</td><td>371</td><td>157.45</td></tr>
+                            <tr><td style="padding: 8px 10px;">31</td><td style="padding: 8px 10px;">Зомби</td><td>100</td><td>60 725</td><td>378</td><td>160.65</td></tr>
+                            <tr><td style="padding: 8px 10px;">32</td><td style="padding: 8px 10px;">Робокоп</td><td>88</td><td>55 055</td><td>336</td><td>163.85</td></tr>
+                            <tr><td style="padding: 8px 10px;">33</td><td style="padding: 8px 10px;">Король тыкв 🐾</td><td>80</td><td>11 450</td><td>66</td><td>173.48</td></tr>
+                            <tr><td style="padding: 8px 10px;">34</td><td style="padding: 8px 10px;">Друид</td><td>100</td><td>61 985</td><td>350</td><td>177.10</td></tr>
+                            <tr><td style="padding: 8px 10px;">35</td><td style="padding: 8px 10px;">Призрак 🐾</td><td>50</td><td>11 750</td><td>64</td><td>183.59</td></tr>
+                            <tr><td style="padding: 8px 10px;">36</td><td style="padding: 8px 10px;">Блоха 🐾</td><td>70</td><td>17 750</td><td>66</td><td>268.94</td></tr>
+                            <tr><td style="padding: 8px 10px;">37</td><td style="padding: 8px 10px;">Калима 🐾</td><td>50</td><td>21 450</td><td>68</td><td>315.44</td></tr>
+                            <tr><td style="padding: 8px 10px;">38</td><td style="padding: 8px 10px;">Паук 🐾</td><td>85</td><td>24 535</td><td>67</td><td>366.19</td></tr>
+                            <tr><td style="padding: 8px 10px;">39</td><td style="padding: 8px 10px;">Богомол 🐾</td><td>60</td><td>25 860</td><td>70</td><td>369.43</td></tr>
+                            <tr><td style="padding: 8px 10px;">40</td><td style="padding: 8px 10px;">Флаундер 🐾</td><td>130</td><td>32 845</td><td>72</td><td>456.18</td></tr>
+                            <tr><td style="padding: 8px 10px;">41</td><td style="padding: 8px 10px;">Марионетка 🐾</td><td>130</td><td>31 675</td><td>69</td><td>459.06</td></tr>
+                            <tr><td style="padding: 8px 10px;">42</td><td style="padding: 8px 10px;">Троглодит 🐾</td><td>150</td><td>52 478</td><td>114</td><td>460.33</td></tr>
+                            <tr><td style="padding: 8px 10px;">43</td><td style="padding: 8px 10px;">Улитка 🐾</td><td>150</td><td>58 735</td><td>122</td><td>481.43</td></tr>
+                            <tr><td style="padding: 8px 10px;">44</td><td style="padding: 8px 10px;">Гиблинг 🐾</td><td>150</td><td>63 578</td><td>130</td><td>489.06</td></tr>
+                            <tr><td style="padding: 8px 10px;">45</td><td style="padding: 8px 10px;">Головастик 🐾</td><td>100</td><td>35 675</td><td>70</td><td>509.64</td></tr>
+                            <tr><td style="padding: 8px 10px;">46</td><td style="padding: 8px 10px;">Ворон 🐾</td><td>110</td><td>28 935</td><td>54</td><td>535.83</td></tr>
+                            <tr><td style="padding: 8px 10px;">47</td><td style="padding: 8px 10px;">Айбо 🐾</td><td>100</td><td>38 945</td><td>68</td><td>572.72</td></tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
           </div>
         </div>
-
-        <div class="accordion wip">
-          <button class="accordion-header" onclick="toggleAccordion(this)">
-            <span>Алгоритм скупки вещей за купюры <span class="badge">В разработке</span></span>
-            <span>▼</span>
-          </button>
-          <div class="accordion-body">
-            <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
-              <div style="background: var(--bg-input); padding: 14px; border-radius: 8px; border: 1px solid var(--border);">
-                <h4 style="margin-bottom: 6px;">Скупка за купюры (С донатом)</h4>
-                <p style="color: var(--text-muted); font-size: 0.9rem;">Алгоритм пока в разработке...</p>
-              </div>
-              <div style="background: var(--bg-input); padding: 14px; border-radius: 8px; border: 1px solid var(--border);">
-                <h4 style="margin-bottom: 6px;">Скупка за купюры (Без доната)</h4>
-                <p style="color: var(--text-muted); font-size: 0.9rem;">Алгоритм пока в разработке...</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
 
     <!-- 5. КВЕСТЫ -->
